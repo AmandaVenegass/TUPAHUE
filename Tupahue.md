@@ -89,8 +89,6 @@ En el Cerro San Cristóbal hay mucho flujo de personas todos los días, pero la 
 
 ## Objetivos
 
-> Qué busca lograr el proyecto, en uno a tres puntos.
-
 1. Transformar el recorrido del Cerro San Cristóbal en una experiencia de juego colaborativo donde cada uno tiene un rol y se necesite resolver las misiones en equipo.
 2. Promover el encuentro y la construcción de la comunidad entre las personas.
 
@@ -104,10 +102,8 @@ En el Cerro San Cristóbal hay mucho flujo de personas todos los días, pero la 
 ## Sistema
 
 ### Esquema general
+<img width="510" height="347" alt="image" src="https://github.com/user-attachments/assets/47cf272a-4dc5-4814-9678-0078404fcd7e" />
 
-> Actores, componentes y relaciones, igual que en la ficha tabloide.
-
-*(Imagen / esquema)*
 
 ### Bill of materials
 
@@ -123,14 +119,11 @@ En el Cerro San Cristóbal hay mucho flujo de personas todos los días, pero la 
 | **Total** | | | | **$0** | |
 
 ### Software
-
-> Qué corre dónde. Dejar solo las filas que correspondan.
-
-| Parte | Dónde corre | Lenguaje o herramienta | Archivo |
+| Parte | Dónde corre | Lenguaje o herramienta | 
 |---|---|---|---|
-| Interfaz, lógica y sensores | Navegador del celular | HTML, CSS y JavaScript | |
-| Reconocimiento de imagen | Navegador del celular | JavaScript (TensorFlow.js y COCO-SSD) | |
-| Comunicación entre celulares | Navegador del celular y servidor MQTT en internet | JavaScript (mqtt.js) | |
+| Interfaz, lógica y sensores | Navegador del celular | HTML, CSS y JavaScript |
+| Reconocimiento de imagen | Navegador del celular | JavaScript (TensorFlow.js y COCO-SSD) | 
+| Comunicación entre celulares | Navegador del celular y servidor MQTT en internet | JavaScript (mqtt.js) |
 
 ### Dependencias
 
@@ -147,7 +140,7 @@ En el Cerro San Cristóbal hay mucho flujo de personas todos los días, pero la 
 
 ### Diagrama de flujo
 
-*(Imagen / diagrama)*
+<img width="2245" height="1587" alt="DIAGRAMA DE FLUJO" src="https://github.com/user-attachments/assets/f32d22c9-2da0-48a8-94e7-7ca939fa11f2" />
 
 ---
 
@@ -175,7 +168,7 @@ case 'nfc':
 
 ### Bloque 3
 
-Es la validación de fotos. Según el modo de la tarea, decide si la foto cuenta:
+Es la validación de fotos. Según el modo de la tarea, decide si la foto cuenta
 
 ```js
 if (T.modo==='color'){ ...convierte píxeles a HSL y compara contra el rango de tono... }
@@ -194,7 +187,7 @@ Nuestras primeras ideas consistían en desarrollar una aplicación con una esté
 
 ### Imágenes
 
-*(Imágenes del proceso)*
+
 
 ---
 
