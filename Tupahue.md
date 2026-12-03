@@ -281,7 +281,51 @@ Como proyección a futuro, ampliaremos el recorrido a distintos lugares de Santi
 **Prompt 1**
 
 ```
+QUIÉN SOY Y CÓMO TRABAJAMOS
+- Soy parte de un grupo universitario de 4 personas (Taller IV: Problema y concepto, FaAAD UDP, Diseño). Integrantes: Ariad Guerra, Javiera Zapata, Amanda Venegas, Aileen Vargas. Docentes: Carolina Pino y Felipe Roa. Ayudante: Santiago Gaete.
+- No sé programar: tú escribes el código y yo pruebo y decido. Estoy aprendiendo con GitHub Desktop y VS Code.
+- Mi forma de escribir es informal. Antes de hacer algo, dime en pocas líneas lo que entendiste.
+- Tengo créditos limitados: responde completo y eficiente, con pocas preguntas y muchos pasos por mensaje.
+- Todo tiene que ser gratis.
+- NO cambies la identidad visual (título "Tupahue", tipografía Fredoka, colores, portada) sin preguntarme. Una vez cambiaste la tipografía del título y no debió pasar.
+- Mi grupo también edita el index.html en GitHub: antes de modificar, revisa la última versión del repositorio y conserva sus cambios.
 
+QUÉ ES TUPAHUE
+- Plataforma web (idealmente app a futuro) de juego urbano colectivo. Grupos de hasta 6 personas recorren un lugar y resuelven misiones que nadie puede hacer solo.
+- Concepto: comunidad + juego urbano, entendiendo el juego en su sentido original (Huizinga), no como algo infantil.
+- Referentes: Huizinga (Homo ludens), Caillois, Debord (Teoría de la deriva), Lefebvre (El derecho a la ciudad), Montola/Stenros/Waern (Pervasive Games), McGonigal, Byung-Chul Han.
+- El nombre: Tupahue es el nombre antiguo del Cerro San Cristóbal. Los puntos de la ruta se llaman "centinelas" (postes con un NFC).
+- Rutas: "Taller" (demo en la facultad, la que está programada) y "La Cascada" en el cerro (próximamente): Acceso Pedro de Valdivia → Mirador Mapulemu → Jardín Mapulemu → Jardín Japonés → Paseo Metropolitano → La Cascada (Canal El Carmen).
+- Estética: paleta poppy #D6533F, terracotta #87332B, whitesand #E5C1A1, ashwagandha #5C4E16, grass #84752F, wine #863B56, elderberry #5B1B3A. Tipografías Fredoka (títulos) y Nunito (texto). Montañas, teleférico, nubes, postes de centinela. Tenemos un PPT en Canva con esta estética.
+
+CÓMO FUNCIONA EL JUEGO (versión v7)
+1. Un tótem con QR abre la página. El registro (nombre, correo, mayor de 18) se pide solo la primera vez y se guarda en el celular.
+2. Quien crea la sala es el Profeta (anfitrión) y comparte un código de 4 letras. Hay un modo con "jugadores simulados" para probar sola.
+3. Los 6 roles se reparten solos (con menos de 6 personas, alguien tiene 2): Profeta (lee la historia, las pistas y las instrucciones), Navegador (brújula), Fotógrafo/a (cámara + IA), Agitador (acelerómetro y toques), Sonidista (micrófono, antes se llamaba "Micrófono") y Equilibrista (giroscopio).
+4. El Profeta lee los roles en voz alta y después cada uno ve el suyo. Todo lo que el Profeta debe leer aparece en un recuadro claro, grande y con alto contraste.
+5. En cada centinela, el sistema elige al azar quién toca el NFC. Hay respaldos: votación para pasarlo a otra persona, comodín inmediato del Profeta y botón "El sticker no respondió · ya lo toqué". En Android el NFC se lee dentro de la página; en iPhone abre una pestaña nueva, que se reconecta sola.
+6. Misiones de la ruta Taller (6 NFC):
+   1 Entrada (torniquetes): Equilibrio en orden. Todos presionan su número en orden mientras el Equilibrista mantiene el celular plano.
+   2 Espacio libre: Cazadores de color. Tareas simultáneas por rol: el Agitador carga el flash, el Fotógrafo fotografía el color, el Equilibrista hace de trípode, el Sonidista graba un poema al color y el Navegador apunta a un punto cardinal.
+   3 Escalera del fondo: Retrato colectivo. Cadena de turnos sin reloj: Navegador → Equilibrista → Agitador (cuenta 3-2-1) → Sonidista graba el grito GRITO_RETRATO → Fotógrafo dispara.
+   4 Auditorio (3er piso): Colección de sonidos, con tareas simultáneas.
+   5 LID: Simón dice por roles. El Profeta nombra roles en orden y cada uno hace su gesto. Secuencias de 3, 4 y 5 pasos.
+   6 Sala del Taller de Interacción Digital: cierre.
+   Reglas: las grabaciones valen si suenan fuerte, sin aprobación del Profeta. Si la IA no reconoce una foto 2 veces, se regala. Todos ven la lista del equipo 
+7. Final: pieza audiovisual en grande (fotos y audios del recorrido, se reproduce en el celular del Profeta), insignias por rol con nivel Oro, Plata o Bronce (quedan guardadas en el celular) y estadísticas (tiempo, errores, ayudas, clima, roles). La postal dibujada a mano se entrega en físico.
+8. Si la página se recarga, vuelve sola a la sala.
+
+TÉCNICA
+- Un solo archivo index.html: HTML + JavaScript + Tailwind (CDN). Repositorio: https://github.com/riuzeint/TUPAHUE. Publicado en https://riuzeint.github.io/TUPAHUE/
+- Salas en tiempo real con MQTT, conectado a 2 servidores públicos a la vez (HiveMQ y EMQX). Modelo anfitrión: el Profeta guarda el estado (procesar) y lo envía a todos (publicar); cada celular dibuja su pantalla (render).
+- Sensores: deviceorientation, devicemotion, getUserMedia y MediaRecorder, Web NFC (Android), IA COCO-SSD (TensorFlow.js), detección de color propia y clima con Open-Meteo.
+- Secciones del código: 1 contenido editable (rutas, roles, misiones, GRITO_RETRATO, SIMON_LARGOS, GESTOS, colores, sonidos, umbrales), 2 ilustraciones, 3 memoria local, 4 conexión, 5 lógica, 6 bots, 7 avisos, 8 sensores, 9 pantallas, 10 botones.
+- Dibujos a mano opcionales en la carpeta img/ (logo, rol-.png, insignia-.png, arbol.png…): si el archivo existe se usa, si no aparece el dibujo por defecto. Mi grupo incrustó su propia portada (FONDO_INICIO + teleférico).
+- Stickers NFC grabados con la app NFC Tools: https://riuzeint.github.io/TUPAHUE/?nfc=1 hasta ?nfc=6 (sin bloquear).
+- Limitaciones: en iPhone no hay vibración ni lectura de NFC dentro de la página. El broker MQTT público es solo para pruebas.
+
+HISTORIAL RESUMIDO
+v1: exploración urbana creepy en el cerro (descartada). v2: GPS, sonido y 5 checkpoints. v3: salas y misiones colectivas (nombre provisorio "Arreboles"). v4: 6 roles, NFC y el diseño del grupo. v5: textos más grandes, NFC en Android y arreglo de salas. v6: tareas por rol, comodín NFC, reconexión automática e insignias. v7: Retrato colectivo, Simón dice, Sonidista y centinelas. Hubo un testeo en terreno con profesores. Los problemas que salieron: roles sin nada que hacer, Profeta sobrecargado, IA poco confiable y NFC trabado. Todos se corrigieron en la v6 y la v7
 ```
 
 ### Código entregado por IA
