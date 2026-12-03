@@ -210,6 +210,7 @@ Nuestras primeras ideas consistían en desarrollar una aplicación con una esté
 ### Imágenes
 
 <img width="4157" height="2910" alt="Diseño sin título (4) (2)" src="https://github.com/user-attachments/assets/93d598f0-423d-4eb7-8b7f-49a3d4a239c2" />
+* [Ver imágenes del proyecto](Imagenes.md)
 
 
 
