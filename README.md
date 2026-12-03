@@ -82,6 +82,8 @@ El juego valida cada acción contra sus reglas:
 
 Buscamos contar con panoramas entretenidos y gratuitos que aprovechen los espacios públicos como el Cerro San Cristóbal transformando su recorrido en una experiencia lúdica donde las personas puedan reunirse, colaborar y construir comunidad a través del juego, sin necesidad de pagar por ello.
 
+Basado en la teoría, diseño y dinamica de los juegos ubicuos.
+
 ---
 
 ## Persona Usuaria Objetivo
@@ -141,10 +143,11 @@ En el Cerro San Cristóbal hay un flujo constante de personas todos los días, p
 | **Total** | | | | **$25.064** | |
 
 ### Software
-| Parte | Dónde corre | Lenguaje o herramienta | 
-|---|---|---|---|
+
+| Parte | Dónde corre | Lenguaje o herramienta |
+| :--- | :--- | :--- |
 | Interfaz, lógica y sensores | Navegador del celular | HTML, CSS y JavaScript |
-| Reconocimiento de imagen | Navegador del celular | JavaScript (TensorFlow.js y COCO-SSD) | 
+| Reconocimiento de imagen | Navegador del celular | JavaScript (TensorFlow.js y COCO-SSD) |
 | Comunicación entre celulares | Navegador del celular y servidor MQTT en internet | JavaScript (mqtt.js) |
 
 ### Dependencias
@@ -269,8 +272,6 @@ Como proyección a futuro, ampliaremos el recorrido a distintos lugares de Santi
 ---
 
 ## Uso de IA
-
-> Declarar todo uso de IA. El grupo debe poder explicar cada línea del código que entrega.
 
 | IA | Licencia | Problema a resolver | Qué usamos o descartamos |
 |---|---|---|---|
