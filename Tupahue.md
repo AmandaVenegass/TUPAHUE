@@ -208,9 +208,9 @@ if (T.modo==='objeto'){ const mo = await Promise.race([cargarIA(), timeout 12s])
 Nuestras primeras ideas consistían en desarrollar una aplicación con una estética más mística, que permitiera descubrir lugares extraños o poco conocidos del Cerro San Cristóbal y entregar información sobre ellos. Sin embargo, esta propuesta terminó descartándose, ya que la experiencia que queríamos transmitir no se relacionaba tanto con la búsqueda de información, sino con generar una experiencia de exploración, juego y poder generar una nueva comunidad dentro del cerro.
 
 ### Imágenes
-
-<img width="4157" height="2910" alt="Diseño sin título (4) (2)" src="https://github.com/user-attachments/assets/93d598f0-423d-4eb7-8b7f-49a3d4a239c2" />
 * [Ver imágenes del proyecto](Imagenes.md)
+<img width="4157" height="2910" alt="Diseño sin título (4) (2)" src="https://github.com/user-attachments/assets/93d598f0-423d-4eb7-8b7f-49a3d4a239c2" />
+
 
 
 
