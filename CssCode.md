@@ -1,4 +1,5 @@
-```html {
+```
+html {
     overflow-x: hidden;
     color-scheme: light
 }
