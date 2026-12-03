@@ -1,3 +1,4 @@
+```
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -872,3 +873,4 @@ render();
 </script>
 </body>
 </html>
+```
