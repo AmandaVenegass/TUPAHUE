@@ -30,27 +30,55 @@ Tupahue es un juego colaborativo web y móvil que transforma el espacio público
 - Ficha tabloide
 - Código
 
----
-
 ## Concepto
 
-El concepto principal de nuestra plataforma es **"el juego como forma de habitar y dar sentido al espacio compartido"** (Huizinga, *Homo ludens*). El juego no es solo un pasatiempo infantil, sino que genera cultura y comunidad. Tupahue transforma el cerro, un espacio de ocio pasivo y solitario, en un escenario de encuentro colectivo.
+El concepto principal de nuestra plataforma es «el juego como forma de habitar y dar sentido al espacio compartido» (Huizinga, Homo ludens). El juego no es solo un pasatiempo infantil, sino que genera cultura y comunidad. Dialogamos con el espacio, dándole sentido y convirtiéndolo en una extensión de nuestra propia experiencia
 
----
+Tupahue, antiguo nombre del Cerro San Cristóbal, significa «centinela». Esta idea se relaciona con nuestra propuesta, ya que buscamos transformar la relación de las personas con el territorio, pasando de una ocupación pasiva a una experiencia de conexión, observación y exploración. Así, buscamos innovar en la forma de interactuar y habitar los espacios, considerando sus dinámicas cotidianas y cómo, a través de un territorio compartido, se forman comunidades.
 
 ## Descripción
 
 Tupahue es un juego colaborativo web y móvil que transforma el espacio público en una misión en grupo. Al escanear un tótem en la entrada, cada integrante recibe un rol que usa un sensor distinto del celular, por lo que las misiones solo se logran trabajando en equipo. Siguiendo pistas, el grupo recorre la ruta desde la entrada Pedro de Valdivia del cerro hasta la meta, La Cascada, resolviendo retos y capturando momentos del camino. Al final recibe una postal y una pieza audiovisual para recordar lo vivido.
 
-> Cómo se usa, paso a paso, desde que la persona lo ve hasta que se va.
+## Cómo se usa
 
-- **Input:** el escaneo del tótem y de los NFC, el código de la sala y los sensores de cada celular (brújula, cámara, micrófono, acelerómetro y giroscopio).
-- **Procesamiento:** *(qué decide)*
-- **Output:** las pistas del Profeta, la flecha y el sonido de la brújula, los avisos de misión, las estadísticas, la postal y la pieza audiovisual.
+**Paso a paso**
 
+1. El grupo llega a la entrada Pedro de Valdivia y ve el tótem.
+2. Escanean el tótem con el celular y entran al juego.
+3. Crean o ingresan a una sala con un código, y cada integrante recibe un rol.
+4. Siguiendo las pistas del Profeta y la flecha de la brújula, el grupo camina hacia el primer punto.
+5. En cada punto escanean el NFC correspondiente, respetando el turno de quien debe hacerlo.
+6. Resuelven la misión en equipo, cada quien con el sensor de su rol (por ejemplo, tomar una foto que el juego valida).
+7. Repiten el proceso hasta llegar a la meta, La Cascada.
+8. Al terminar, reciben las estadísticas, una postal y una pieza audiovisual para recordar lo vivido.
+
+**Input**
+
+- El escaneo del tótem y de los NFC.
+- El código de la sala.
+- Los sensores de cada celular (brújula, cámara, micrófono, acelerómetro y giroscopio).
+
+**Procesamiento**
+
+El juego valida cada acción contra sus reglas:
+
+- Decide si el NFC escaneado corresponde al punto actual y si le toca el turno a esa persona. Si no, avisa y no avanza.
+- Asigna a cada integrante su rol y sensor.
+- Valida las fotos de las misiones: por color (comparando el tono) o por objeto (reconocimiento de imágenes con COCO-SSD).
+- Decide cuándo una misión se completa, cuándo cuenta un error y cuándo el grupo pasa al siguiente punto o al cierre.
+- Sincroniza a todos los celulares de la sala para que vean el mismo estado de la partida.
+
+**Output**
+
+- Las pistas del Profeta.
+- La flecha y el sonido de la brújula.
+- Los avisos de misión.
+- Las estadísticas.
+- La postal y la pieza audiovisual.
 ---
 
-## Fundamentación *(falta)*
+## Fundamentación 
 
 Buscamos contar con panoramas entretenidos y gratuitos que aprovechen los espacios públicos como el Cerro San Cristóbal transformando su recorrido en una experiencia lúdica donde las personas puedan reunirse, colaborar y construir comunidad a través del juego, sin necesidad de pagar por ello.
 
@@ -69,19 +97,17 @@ Tupahue está pensado para grupos de personas que habitan el Cerro San Cristóba
 
 ## Contexto y problema
 
-### Trabajo de campo *(necesito terminarlo)*
+### Trabajo de campo
 
-> Cuándo fuimos al lugar asignado, qué observamos, con quiénes hablamos y qué encontramos.
+El 24 de octubre de 2026, alrededor de las 13:00 hrs, realizamos nuestra primera visita al Cerro San Cristóbal. Recorrimos el sector desde la entrada de Pedro de Valdivia y observamos cómo las personas utilizan el cerro y sus distintos espacios. Identificamos distintos perfiles de usuarios habituales: deportistas, ciclistas, grupos de scouts, turistas y visitantes locales.
 
-El 24 de octubre de 2026, alrededor de las 13:00 hrs, realizamos nuestra primera visita al Cerro San Cristóbal. Desde la entrada de Pedro de Valdivia observamos cómo las personas interactúan con el cerro y utilizan sus espacios. Identificamos distintos tipos de perfiles de usuario habituales del cerro como deportistas, ciclistas, grupo de scouts, turistas y santiaguinos, y nuestro descubrimiento fue que ...
+Durante el recorrido, observamos que las actividades se desarrollan principalmente de manera individual o dentro de grupos ya establecidos. Algunas personas utilizan el cerro para hacer deporte, otras para descansar, pasear o recorrer sus senderos. También identificamos que existen espacios de encuentro, pero estos no necesariamente generan interacción entre personas.
 
-Notamos que solo habitan ciertos lugares, mayormente en grupo, pero sin interactuar con otros grupos ni con el espacio que los rodea.
+Nuestro principal descubrimiento fue que el cerro funciona como un lugar de recreación y tránsito donde cada persona o grupo realiza sus propias actividades. lo cual identificamos una oportunidad: utilizar el juego como una herramienta para fomentar la interacción, la colaboración y la construcción de comunidad dentro del espacio público
 
 ### Problema u oportunidad *(proceso)*
 
-> Problemática identificada en un párrafo: qué pasa, dónde, a quién afecta y qué evidencia lo demuestra.
-
-En el Cerro San Cristóbal hay mucho flujo de personas todos los días, pero la mayoría lo usa solo para hacer deporte, pasear o descansar. Además, hay muchos lugares recreativos que son de pago.
+En el Cerro San Cristóbal hay un flujo constante de personas todos los días, pero la mayoría lo usa solo para hacer deporte, pasear o descansar. Esto afecta a quienes lo visitan, tanto habitantes de la ciudad como turistas, que recorren el cerro y no tienen oportunidades de experimentar el espacio de forma colectiva. A esto se suma que muchas de las actividades recreativas disponibles son de pago, lo que limita las opciones gratuitas para quienes buscan algo distinto. Esto se refleja en que la oferta de actividades del parque se concentra en atracciones de pago (como el teleférico, el funicular o el zoológico), dejando escasas alternativas gratuitas y participativas para activar el recorrido.
 
 ---
 
@@ -108,10 +134,10 @@ En el Cerro San Cristóbal hay mucho flujo de personas todos los días, pero la 
 | Componente | Valor o modelo | Cantidad | Precio unitario | Subtotal | Link de compra |
 |---|---|---|---|---|---|
 | NFC | Ntag213 | 5 | $700 | $3.500 |[link](https://afel.cl/products/usable-capacity-504-bytes-protocol-iso-14443a?variant=49426959564952&country=CL&currency=CLP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_term=&utm_campaign=@+Smart+Shopping+2&utm_source=adwords&utm_medium=ppc&hsa_acc=1808722794&hsa_cam=19569174895&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=19560974580&gbraid=0AAAAADBMsFRXd-DPEb_qcYcwjaS2RuF9h&gclid=CjwKCAiAoL_YBhAnEiwADSU8Ep8GxxXLjQtikhhPeASfuo3az17D4VeTDUESlLGLUf4qp6i1t4s3hxoC4CMQAvD_BwE) |
-| Impresión 3D | 10.084 | 5 | $10.084 | $13.584 | [link](https://www.lab3dchile.com/) |
-| Tarugos | 1000 | 25 | $40 | $14.584 |  [link](https://www.mercadolibre.cl/tarugos-madera-estriados-6mm-universal-espigas-resistentes/up/MLCU368369536)|
-| Madera | 5490 | 1 | $5.490 | $19.074 | [link](https://ferromarco.cl/producto/pino-cepillado-1x6x3-20-mts?gad_source=1&gad_campaignid=24355034319&gbraid=0AAAABE7See5yhyjvuhhkpHpLogGaezTId&gclid=CjwKCAiAoL_YBhAnEiwADSU8Emz1IBmV1j1N49rAE2Z7m0YvH3HC2dZWylhXQmoPu2xMw3nYz8h_whoCvEoQAvD_BwE) |
-| Pasto sintético | 5990 | 1 | $5.990 | $25.064 | [link](https://multipisos.cl/products/pasto-sintetico-30mm-linea-premium-4m-de-ancho?variant=44997644812339&country=CL&currency=CLP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=24548449601&gbraid=0AAAAAol7UnAhzhIasbVzOr35P7UzaYU8g&gclid=CjwKCAiAoL_YBhAnEiwADSU8Eja7xdpUqMyv8oeMGiT2xbuH5wnBwcWwfEKDLsqmX5KxNV0GRcLLGBoCxM0QAvD_BwE) |
+| Impresión 3D | $10.084 | 5 | $10.084 | $13.584 | [link](https://www.lab3dchile.com/) |
+| Tarugos | $1000 | 25 | $40 | $14.584 |  [link](https://www.mercadolibre.cl/tarugos-madera-estriados-6mm-universal-espigas-resistentes/up/MLCU368369536)|
+| Madera | $5490 | 1 | $5.490 | $19.074 | [link](https://ferromarco.cl/producto/pino-cepillado-1x6x3-20-mts?gad_source=1&gad_campaignid=24355034319&gbraid=0AAAABE7See5yhyjvuhhkpHpLogGaezTId&gclid=CjwKCAiAoL_YBhAnEiwADSU8Emz1IBmV1j1N49rAE2Z7m0YvH3HC2dZWylhXQmoPu2xMw3nYz8h_whoCvEoQAvD_BwE) |
+| Pasto sintético | $5990 | 1 | $5.990 | $25.064 | [link](https://multipisos.cl/products/pasto-sintetico-30mm-linea-premium-4m-de-ancho?variant=44997644812339&country=CL&currency=CLP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=24548449601&gbraid=0AAAAAol7UnAhzhIasbVzOr35P7UzaYU8g&gclid=CjwKCAiAoL_YBhAnEiwADSU8Eja7xdpUqMyv8oeMGiT2xbuH5wnBwcWwfEKDLsqmX5KxNV0GRcLLGBoCxM0QAvD_BwE) |
 | **Total** | | | | **$25.064** | |
 
 ### Software
@@ -254,7 +280,7 @@ Como proyección a futuro, ampliaremos el recorrido a distintos lugares de Santi
 **Prompt 1**
 
 ```
-acá va el prompt
+
 ```
 
 ### Código entregado por IA
