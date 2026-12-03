@@ -105,7 +105,7 @@ Durante el recorrido, observamos que las actividades se desarrollan principalmen
 
 Nuestro principal descubrimiento fue que el cerro funciona como un lugar de recreación y tránsito donde cada persona o grupo realiza sus propias actividades. lo cual identificamos una oportunidad: utilizar el juego como una herramienta para fomentar la interacción, la colaboración y la construcción de comunidad dentro del espacio público
 
-### Problema u oportunidad *(proceso)*
+### Problema u oportunidad 
 
 En el Cerro San Cristóbal hay un flujo constante de personas todos los días, pero la mayoría lo usa solo para hacer deporte, pasear o descansar. Esto afecta a quienes lo visitan, tanto habitantes de la ciudad como turistas, que recorren el cerro y no tienen oportunidades de experimentar el espacio de forma colectiva. A esto se suma que muchas de las actividades recreativas disponibles son de pago, lo que limita las opciones gratuitas para quienes buscan algo distinto. Esto se refleja en que la oferta de actividades del parque se concentra en atracciones de pago (como el teleférico, el funicular o el zoológico), dejando escasas alternativas gratuitas y participativas para activar el recorrido.
 
@@ -285,6 +285,9 @@ Como proyección a futuro, ampliaremos el recorrido a distintos lugares de Santi
 ```
 
 ### Código entregado por IA
+* [Codigo html](./html.md)
+* [Codigo script js ](./scriptjs.md)
+* [CSS](./CSS.md)
 
 > Archivo: qué líneas o funciones entregó la IA y qué les modificamos.
 
@@ -292,15 +295,59 @@ Como proyección a futuro, ampliaremos el recorrido a distintos lugares de Santi
 
 ## Referentes y bibliografía
 
-### Referentes
+[Leer la investigación](./Investigacion.md)
 
-> Nombre del referente
-> Apellido, N. (año). Título de la obra o proyecto. Medio, lugar. https://enlace.cl
-> Qué tomamos de este referente y en qué nos diferenciamos.
+- **Huizinga, J. (1938). *Homo ludens*. Alianza Editorial.**
 
-**Huizinga, J. (1938). *Homo ludens*. Alianza Editorial.**
+Huizinga define el juego como una acción libre, ejecutada "como si" y sentida como situada fuera de la vida corriente. Es anterior a la cultura y, de hecho, la produce. Introduce el concepto central del "círculo mágico": un espacio (físico o ideal) con reglas propias, separado de lo cotidiano, donde las jerarquías normales se suspenden.
 
-Johan Huizinga (*Homo Ludens*, 1938): Huizinga define el juego como una acción libre, ejecutada "como si" y sentida como situada fuera de la vida corriente. Es anterior a la cultura y, de hecho, la produce. Introduce el concepto central del "círculo mágico": un espacio (físico o ideal) con reglas propias, separado de lo cotidiano, donde las jerarquías normales se suspenden.
+- **Montola, M., Stenros, J., & Waern, A. (2009). *Pervasive games: Theory and design*. Morgan Kaufmann.**
+
+Definen los juegos omnipresentes como aquellos que expanden las fronteras espaciales, temporales y sociales del juego clásico, integrando el mundo físico, elementos cotidianos y a personas que no son jugadoras (non-players).
+
+Tomamos: los checkpoints con stickers NFC en espacios públicos del cerro San Cristóbal (como el trayecto de la cascada) y el uso de sensores del celular, que difuminan la línea entre realidad urbana y ficción. El cerro funciona como "tablero".
+
+En qué nos diferenciamos: el celular es solo un puente. La atención debe quedar en los compañeros y en el entorno, no en la pantalla.
+
+- **Debord, G. (1958). Teoría de la deriva. *Internationale Situationniste*, (2).**
+
+La deriva es una forma de tránsito continuo por el espacio urbano que invita a abandonar las motivaciones habituales de desplazamiento (trabajo, consumo, utilidad) y a dejarse llevar por el terreno y los encuentros fortuitos.
+
+Tomamos: en lugar de un mapa exacto, el juego usa las pistas narradas por el Profeta y las direcciones generales de la brújula del Navegador. El mapa se va desbloqueando al completar retos. Esto lleva al grupo a perderse sutilmente, observar y escuchar el lugar.
+
+En qué nos diferenciamos: la deriva original es libre y sin estructura. La nuestra es colaborativa y guiada por roles y misiones.
+
+- **Lefebvre, H. (1968). *El derecho a la ciudad*. Ediciones Península.**
+
+La ciudad no es un producto ni un espacio funcional, sino una "obra" que sus habitantes deben reapropiarse, resignificar y vivir. El derecho a la ciudad es el derecho a transformar el espacio urbano y a participar en su creación.
+
+Tomamos: el juego permite reapropiarse del espacio público y dotarlo de nuevos significados mediante la experiencia compartida, fuera de las lógicas capitalistas de tránsito.
+
+En qué nos diferenciamos: no buscamos transformar físicamente el espacio. La resignificación ocurre desde la experiencia lúdica y comunitaria.
+
+- **Caillois, R. (1958). *Los juegos y los hombres: La máscara y el vértigo*. Fondo de Cultura Económica.**
+
+Clasifica los juegos en cuatro categorías: Agon (competencia), Alea (azar), Mimicry (simulación/roles) e Ilinx (vértigo).
+
+Tomamos: Mimicry como dinámica principal, con roles como el Fotógrafo o el Micrófono que dictan el comportamiento de cada jugador. También Alea, mediante el sistema que elige al azar quién escanea el sticker NFC, para que nadie domine la experiencia ni quede aislado. Las misiones exigen cooperación (la foto del Fotógrafo solo es válida si el Equilibrista mantiene el celular nivelado).
+
+En qué nos diferenciamos: descartamos por completo el Agon. No hay competencia, solo interdependencia.
+
+- **McGonigal, J. (2011). *Reality is broken: Why games make us better and how they can change the world*. Penguin Press.**
+
+Plantea que la realidad cotidiana (aislamiento, estrés, falta de recompensas intrínsecas) está "rota", y que los juegos, al ofrecer trabajo significativo, metas claras y sentido de pertenencia, pueden reparar esas fracturas sociales y mejorar el bienestar.
+ 
+Tomamos:Tupahue como herramienta reparadora. Cada persona es indispensable para alcanzar una meta común, lo que genera recompensas intrínsecas y conexión social real.
+
+**En qué nos diferenciamos:** usamos la tecnología para revertir la hiper-individualización que ella misma fomenta, y no para captar la atención del usuario como lo hacen las aplicaciones convencionales.
+
+- **Han, B.-C. (2020). *La desaparición de los rituales: Una tipología del presente*. Herder Editorial.**
+
+Sostiene que la sociedad contemporánea vive una crisis provocada por el neoliberalismo. Los rituales generan comunidad mediante prácticas simbólicas compartidas que trascienden al individuo, mejoran la salud mental y la concentración, dan arraigo y seguridad, y regulan los impulsos para una convivencia basada en el respeto.
+
+Tomamos: entender Tupahue como un nuevo ritual, un tiempo festivo y compartido que se opone al consumo digital superficial y sin fin, y que ofrece una experiencia física, comunitaria y memorable.
+ 
+En qué nos diferenciamos: Han analiza el ritual como fenómeno social amplio. Nosotros lo diseñamos de forma deliberada en una plataforma interactiva y de duración acotada.
 
 ### Bibliografía
 
