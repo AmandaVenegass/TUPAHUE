@@ -329,11 +329,9 @@ v1: exploración urbana creepy en el cerro (descartada). v2: GPS, sonido y 5 che
 ```
 
 ### Código entregado por IA
-* [Codigo html](./htmlCode)
+* [Codigo html](./htmlCode.md)
 * [Codigo script js ](./scriptjsCode.md)
 * [CSS](./CssCode.md)
-
-> Archivo: qué líneas o funciones entregó la IA y qué les modificamos.
 
 ---
 
