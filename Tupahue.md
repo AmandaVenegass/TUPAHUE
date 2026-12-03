@@ -58,8 +58,6 @@ Buscamos contar con panoramas entretenidos y gratuitos que aprovechen los espaci
 
 ## Persona Usuaria Objetivo
 
-> Quién lo usa y en qué situación.
-
 Tupahue está pensado para grupos de personas que habitan el Cerro San Cristóbal y quienes quieran experimentarlo de una forma distinta jugando y colaborando.
 
 - **Jóvenes y adultos de 18 a 35 años** que buscan panoramas distintos los fines de semana.
@@ -107,16 +105,14 @@ En el Cerro San Cristóbal hay mucho flujo de personas todos los días, pero la 
 
 ### Bill of materials
 
-> Incluir también los materiales de fabricación y los equipos, como computador, cámara o proyector.
-
 | Componente | Valor o modelo | Cantidad | Precio unitario | Subtotal | Link de compra |
 |---|---|---|---|---|---|
-| NFC | Ntag213 | 5 | $700 | $3.500 | |
-| Impresión 3D | 10.084 | 5 | $10.084 | $13.584 | https:// |
-| Tarugos | 1000 | 25 | $40 | $14.584 | |
-| Madera | 5490 | 1 | $5.490 | $19.074 | https:// |
-| Pasto sintético | 5990 | 1 | $5.990 | $25.064 | |
-| **Total** | | | | **$0** | |
+| NFC | Ntag213 | 5 | $700 | $3.500 |[link](https://afel.cl/products/usable-capacity-504-bytes-protocol-iso-14443a?variant=49426959564952&country=CL&currency=CLP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_term=&utm_campaign=@+Smart+Shopping+2&utm_source=adwords&utm_medium=ppc&hsa_acc=1808722794&hsa_cam=19569174895&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=19560974580&gbraid=0AAAAADBMsFRXd-DPEb_qcYcwjaS2RuF9h&gclid=CjwKCAiAoL_YBhAnEiwADSU8Ep8GxxXLjQtikhhPeASfuo3az17D4VeTDUESlLGLUf4qp6i1t4s3hxoC4CMQAvD_BwE) |
+| Impresión 3D | 10.084 | 5 | $10.084 | $13.584 | [link](https://www.lab3dchile.com/) |
+| Tarugos | 1000 | 25 | $40 | $14.584 |  [link](https://www.mercadolibre.cl/tarugos-madera-estriados-6mm-universal-espigas-resistentes/up/MLCU368369536)|
+| Madera | 5490 | 1 | $5.490 | $19.074 | [link](https://ferromarco.cl/producto/pino-cepillado-1x6x3-20-mts?gad_source=1&gad_campaignid=24355034319&gbraid=0AAAABE7See5yhyjvuhhkpHpLogGaezTId&gclid=CjwKCAiAoL_YBhAnEiwADSU8Emz1IBmV1j1N49rAE2Z7m0YvH3HC2dZWylhXQmoPu2xMw3nYz8h_whoCvEoQAvD_BwE) |
+| Pasto sintético | 5990 | 1 | $5.990 | $25.064 | [link](https://multipisos.cl/products/pasto-sintetico-30mm-linea-premium-4m-de-ancho?variant=44997644812339&country=CL&currency=CLP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=24548449601&gbraid=0AAAAAol7UnAhzhIasbVzOr35P7UzaYU8g&gclid=CjwKCAiAoL_YBhAnEiwADSU8Eja7xdpUqMyv8oeMGiT2xbuH5wnBwcWwfEKDLsqmX5KxNV0GRcLLGBoCxM0QAvD_BwE) |
+| **Total** | | | | **$25.064** | |
 
 ### Software
 | Parte | Dónde corre | Lenguaje o herramienta | 
@@ -187,13 +183,13 @@ Nuestras primeras ideas consistían en desarrollar una aplicación con una esté
 
 ### Imágenes
 
+<img width="4157" height="2910" alt="Diseño sin título (4) (2)" src="https://github.com/user-attachments/assets/93d598f0-423d-4eb7-8b7f-49a3d4a239c2" />
+
 
 
 ---
 
 ## Resultado
-
-> Qué logramos y cómo responde al problema y al concepto.
 
 ### Juego accesible sin instalar nada
 
@@ -232,8 +228,6 @@ Soportes con madera, impresión 3D, tarugos, pasto sintético y NFC. Es fácil d
 El resultado mantiene la idea inicial del juego como forma de habitar el espacio compartido, mediante un recorrido gratuito y colaborativo donde cada integrante cumple un rol. Sin embargo, cambiamos el enfoque de una aplicación mística e informativa a una experiencia de exploración y juego. Además, la interacción se logró principalmente dentro de cada grupo, sin alcanzar del todo la conexión entre grupos distintos.
 
 ### Cosas no conseguidas
-
-> Qué no se logró y por qué.
 
 El juego presenta algunas limitaciones. No logramos generar interacción entre grupos distintos, ya que la colaboración se da principalmente dentro de cada equipo. También existen dificultades técnicas con el reconocimiento de imágenes COCO-SSD, que detecta solo ciertos objetos y puede fallar, y con la activación de sensores en algunos dispositivos, especialmente iPhone. Para esto último, contamos con la alternativa de transferir el rol a otro jugador.
 
