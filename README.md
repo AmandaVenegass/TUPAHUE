@@ -204,8 +204,6 @@ if (T.modo==='objeto'){ const mo = await Promise.race([cargarIA(), timeout 12s])
 
 ### Etapa inicial
 
-> Primeras ideas, lo que se descartó y por qué.
-
 Nuestras primeras ideas consistían en desarrollar una aplicación con una estética más mística, que permitiera descubrir lugares extraños o poco conocidos del Cerro San Cristóbal y entregar información sobre ellos. Sin embargo, esta propuesta terminó descartándose, ya que la experiencia que queríamos transmitir no se relacionaba tanto con la búsqueda de información, sino con generar una experiencia de exploración, juego y poder generar una nueva comunidad dentro del cerro.
 
 ### Imágenes
