@@ -2,7 +2,7 @@
 
 **Juego omnipresente interactivo que promueve comunidades**
 
-Tupahue es un juego colaborativo web y móvil que transforma el espacio público en una aventura colaborativa conectando a grupos de amigos y turistas que recorren el Cerro San Cristóbal.
+Tupahue es un juego colaborativo web y móvil que transforma el espacio público en una aventura colaborativa, conectando a grupos de amigos y turistas que recorren el Cerro San Cristóbal.
 
 ---
 
@@ -32,7 +32,7 @@ Tupahue es un juego colaborativo web y móvil que transforma el espacio público
 
 ## Concepto
 
-El concepto principal de nuestra plataforma es «el juego como forma de habitar y dar sentido al espacio compartido» (Huizinga, Homo ludens). El juego no es solo un pasatiempo infantil, sino que genera cultura y comunidad. Dialogamos con el espacio, dándole sentido y convirtiéndolo en una extensión de nuestra propia experiencia
+El concepto principal de nuestra plataforma es «el juego como forma de habitar y dar sentido al espacio compartido» (Huizinga, Homo ludens). El juego no es solo un pasatiempo infantil, sino que genera cultura y comunidad. Dialogamos con el espacio, dándole sentido y convirtiéndolo en una extensión de nuestra propia experiencia.
 
 Tupahue, antiguo nombre del Cerro San Cristóbal, significa «centinela». Esta idea se relaciona con nuestra propuesta, ya que buscamos transformar la relación de las personas con el territorio, pasando de una ocupación pasiva a una experiencia de conexión, observación y exploración. Así, buscamos innovar en la forma de interactuar y habitar los espacios, considerando sus dinámicas cotidianas y cómo, a través de un territorio compartido, se forman comunidades.
 
@@ -80,15 +80,15 @@ El juego valida cada acción contra sus reglas:
 
 ## Fundamentación 
 
-Buscamos contar con panoramas entretenidos y gratuitos que aprovechen los espacios públicos como el Cerro San Cristóbal transformando su recorrido en una experiencia lúdica donde las personas puedan reunirse, colaborar y construir comunidad a través del juego, sin necesidad de pagar por ello.
+Buscamos contar con panoramas entretenidos y gratuitos que aprovechen los espacios públicos como el Cerro San Cristóbal, transformando su recorrido en una experiencia lúdica donde las personas puedan reunirse, colaborar y construir comunidad a través del juego, sin necesidad de pagar por ello.
 
-Basado en la teoría, diseño y dinamica de los juegos ubicuos.
+Basado en la teoría, diseño y dinámica de los juegos ubicuos.
 
 ---
 
-## Persona Usuaria Objetivo
+## Persona usuaria objetivo
 
-Tupahue está pensado para grupos de personas que habitan el Cerro San Cristóbal y quienes quieran experimentarlo de una forma distinta jugando y colaborando.
+Tupahue está pensado para grupos de personas que habitan el Cerro San Cristóbal y quienes quieran experimentarlo de una forma distinta, jugando y colaborando.
 
 - **Jóvenes y adultos de 18 a 35 años** que buscan panoramas distintos los fines de semana.
 - **Turistas y visitantes:** viajeros nacionales y extranjeros que prefieren descubrir la ciudad a su propio ritmo de forma interactiva.
@@ -105,7 +105,7 @@ El 24 de octubre de 2026, alrededor de las 13:00 hrs, realizamos nuestra primera
 
 Durante el recorrido, observamos que las actividades se desarrollan principalmente de manera individual o dentro de grupos ya establecidos. Algunas personas utilizan el cerro para hacer deporte, otras para descansar, pasear o recorrer sus senderos. También identificamos que existen espacios de encuentro, pero estos no necesariamente generan interacción entre personas.
 
-Nuestro principal descubrimiento fue que el cerro funciona como un lugar de recreación y tránsito donde cada persona o grupo realiza sus propias actividades. lo cual identificamos una oportunidad: utilizar el juego como una herramienta para fomentar la interacción, la colaboración y la construcción de comunidad dentro del espacio público
+Nuestro principal descubrimiento fue que el cerro funciona como un lugar de recreación y tránsito donde cada persona o grupo realiza sus propias actividades. Lo cual identificamos una oportunidad: utilizar el juego como una herramienta para fomentar la interacción, la colaboración y la construcción de comunidad dentro del espacio público.
 
 ### Problema u oportunidad 
 
@@ -129,7 +129,7 @@ En el Cerro San Cristóbal hay un flujo constante de personas todos los días, p
 
 ### Esquema general
 
-![mapa de conceptos clave de tupahue](img/mapa.png)
+![mapa de conceptos clave de Tupahue](img/mapa.png)
 
 ### Bill of materials
 
@@ -164,7 +164,7 @@ En el Cerro San Cristóbal hay un flujo constante de personas todos los días, p
 | GitHub Desktop | – | Subir los cambios del código al repositorio |
 
 ### Diagrama de flujo
-![Diagrama de flujo describiendo pasos de accion de Tupahue](<img/DIAGRAMA DE FLUJO.png>)
+![Diagrama de flujo describiendo pasos de acción de Tupahue](<img/DIAGRAMA DE FLUJO.png>)
 
 
 ## Explicación del código
@@ -191,7 +191,7 @@ case 'nfc':
 
 ### Bloque 3
 
-Es la validación de fotos. Según el modo de la tarea, decide si la foto cuenta
+Es la validación de fotos. Según el modo de la tarea, decide si la foto cuenta.
 
 ```js
 if (T.modo==='color'){ ...convierte píxeles a HSL y compara contra el rango de tono... }
@@ -325,8 +325,8 @@ v1: exploración urbana creepy en el cerro (descartada). v2: GPS, sonido y 5 che
 ```
 
 ### Código entregado por IA
-* [Codigo html](./htmlCode.md)
-* [Codigo script js ](./scriptjsCode.md)
+* [Código HTML](./htmlCode.md)
+* [Código script JS ](./scriptjsCode.md)
 * [CSS](./CssCode.md)
 
 ---
@@ -343,7 +343,7 @@ Huizinga define el juego como una acción libre, ejecutada "como si" y sentida c
 
 Definen los juegos omnipresentes como aquellos que expanden las fronteras espaciales, temporales y sociales del juego clásico, integrando el mundo físico, elementos cotidianos y a personas que no son jugadoras (non-players).
 
-Tomamos: los checkpoints con stickers NFC en espacios públicos del cerro San Cristóbal (como el trayecto de la cascada) y el uso de sensores del celular, que difuminan la línea entre realidad urbana y ficción. El cerro funciona como "tablero".
+Tomamos: los checkpoints con stickers NFC en espacios públicos del Cerro San Cristóbal (como el trayecto de La Cascada) y el uso de sensores del celular, que difuminan la línea entre realidad urbana y ficción. El cerro funciona como "tablero".
 
 En qué nos diferenciamos: el celular es solo un puente. La atención debe quedar en los compañeros y en el entorno, no en la pantalla.
 
@@ -375,9 +375,9 @@ En qué nos diferenciamos: descartamos por completo el Agon. No hay competencia,
 
 Plantea que la realidad cotidiana (aislamiento, estrés, falta de recompensas intrínsecas) está "rota", y que los juegos, al ofrecer trabajo significativo, metas claras y sentido de pertenencia, pueden reparar esas fracturas sociales y mejorar el bienestar.
  
-Tomamos:Tupahue como herramienta reparadora. Cada persona es indispensable para alcanzar una meta común, lo que genera recompensas intrínsecas y conexión social real.
+Tomamos: Tupahue como herramienta reparadora. Cada persona es indispensable para alcanzar una meta común, lo que genera recompensas intrínsecas y conexión social real.
 
-**En qué nos diferenciamos:** usamos la tecnología para revertir la hiper-individualización que ella misma fomenta, y no para captar la atención del usuario como lo hacen las aplicaciones convencionales.
+**En qué nos diferenciamos:** usamos la tecnología para revertir la hiperindividualización que ella misma fomenta, y no para captar la atención del usuario como lo hacen las aplicaciones convencionales.
 
 - **Han, B.-C. (2020). *La desaparición de los rituales: Una tipología del presente*. Herder Editorial.**
 
