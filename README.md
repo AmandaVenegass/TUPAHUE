@@ -34,7 +34,7 @@ Tupahue es un juego colaborativo web y móvil que transforma el espacio público
 
 El concepto principal de nuestra plataforma es «el juego como forma de habitar y dar sentido al espacio compartido» (Huizinga, Homo ludens). El juego no es solo un pasatiempo infantil, sino que genera cultura y comunidad. Dialogamos con el espacio, dándole sentido y convirtiéndolo en una extensión de nuestra propia experiencia.
 
-Tupahue, antiguo nombre del Cerro San Cristóbal, significa «centinela». Esta idea se relaciona con nuestra propuesta, ya que buscamos transformar la relación de las personas con el territorio, pasando de una ocupación pasiva a una experiencia de conexión, observación y exploración. Así, buscamos innovar en la forma de interactuar y habitar los espacios, considerando sus dinámicas cotidianas y cómo, a través de un territorio compartido, se forman comunidades.
+Tupahue, antiguo nombre del Cerro San Cristóbal, significa «Centinela». Esta idea se relaciona con nuestra propuesta, ya que buscamos transformar la relación de las personas con el territorio, pasando de una ocupación pasiva a una experiencia de conexión, observación y exploración. Así, buscamos innovar en la forma de interactuar y habitar los espacios, considerando sus dinámicas cotidianas y cómo, a través de un territorio compartido, se forman comunidades.
 
 ## Descripción
 
