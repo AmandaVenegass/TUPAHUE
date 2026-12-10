@@ -128,8 +128,8 @@ En el Cerro San Cristóbal hay un flujo constante de personas todos los días, p
 ## Sistema
 
 ### Esquema general
-<img width="510" height="347" alt="image" src="https://github.com/user-attachments/assets/47cf272a-4dc5-4814-9678-0078404fcd7e" />
 
+![mapa de conceptos clave de tupahue](img/mapa.png)
 
 ### Bill of materials
 
@@ -164,10 +164,8 @@ En el Cerro San Cristóbal hay un flujo constante de personas todos los días, p
 | GitHub Desktop | – | Subir los cambios del código al repositorio |
 
 ### Diagrama de flujo
+![Diagrama de flujo describiendo pasos de accion de Tupahue](<img/DIAGRAMA DE FLUJO.png>)
 
-<img width="2245" height="1587" alt="DIAGRAMA DE FLUJO" src="https://github.com/user-attachments/assets/f32d22c9-2da0-48a8-94e7-7ca939fa11f2" />
-
----
 
 ## Explicación del código
 
@@ -212,10 +210,7 @@ Nuestras primeras ideas consistían en desarrollar una aplicación con una esté
 
 ### Imágenes
 * [Ver imágenes del proyecto](Imagenes.md)
-<img width="4157" height="2910" alt="Diseño sin título (4) (2)" src="https://github.com/user-attachments/assets/93d598f0-423d-4eb7-8b7f-49a3d4a239c2" />
-
-
-
+![Collage](img/collage.png)
 
 ---
 
