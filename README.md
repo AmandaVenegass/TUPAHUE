@@ -1,6 +1,6 @@
 # TUPAHUE
 
-**Juego omnipresente interactivo que promueve comunidades**
+**Juego ubicuo interactivo que promueve comunidades**
 
 Tupahue es un juego colaborativo web y móvil que transforma el espacio público en una aventura colaborativa, conectando a grupos de amigos y turistas que recorren el Cerro San Cristóbal.
 
@@ -81,8 +81,6 @@ El juego valida cada acción contra sus reglas:
 ## Fundamentación 
 
 Buscamos contar con panoramas entretenidos y gratuitos que aprovechen los espacios públicos como el Cerro San Cristóbal, transformando su recorrido en una experiencia lúdica donde las personas puedan reunirse, colaborar y construir comunidad a través del juego, sin necesidad de pagar por ello.
-
-Basado en la teoría, diseño y dinámica de los juegos ubicuos.
 
 ---
 
@@ -276,6 +274,7 @@ Como proyección a futuro, ampliaremos el recorrido a distintos lugares de Santi
 
 ```
 QUIÉN SOY Y CÓMO TRABAJAMOS
+
 - Soy parte de un grupo universitario de 4 personas (Taller IV: Problema y concepto, FaAAD UDP, Diseño). Integrantes: Ariad Guerra, Javiera Zapata, Amanda Venegas, Aileen Vargas. Docentes: Carolina Pino y Felipe Roa. Ayudante: Santiago Gaete.
 - No sé programar: tú escribes el código y yo pruebo y decido. Estoy aprendiendo con GitHub Desktop y VS Code.
 - Mi forma de escribir es informal. Antes de hacer algo, dime en pocas líneas lo que entendiste.
@@ -285,6 +284,26 @@ QUIÉN SOY Y CÓMO TRABAJAMOS
 - Mi grupo también edita el index.html en GitHub: antes de modificar, revisa la última versión del repositorio y conserva sus cambios.
 
 QUÉ ES TUPAHUE
+
+- Plataforma web (idealmente app a futuro) de juego urbano colectivo. Grupos de hasta 6 personas recorren un lugar y resuelven misiones que nadie puede hacer solo.
+- Concepto: comunidad + juego urbano, entendiendo el juego en su sentido original (Huizinga), no como algo infantil.
+- Referentes: Huizinga (Homo ludens), Caillois, Debord (Teoría de la deriva), Lefebvre (El derecho a la ciudad), Montola/Stenros/Waern (Pervasive Games), McGonigal, Byung-Chul Han.
+- El nombre: Tupahue es el nombre antiguo del Cerro San Cristóbal. Los puntos de la ruta se llaman "centinelas" (postes con un NFC).
+- Rutas: "Taller" (demo en la facultad, la que está programada) y "La Cascada" en el cerro (próximamente): Acceso Pedro de Valdivia → Mirador Mapulemu → Jardín Mapulemu → Jardín Japonés → Paseo Metropolitano → La Cascada (Canal El Carmen).
+- Estética: paleta poppy #D6533F, terracotta #87332B, whitesand #E5C1A1, ashwagandha #5C4E16, grass #84752F, wine #863B56, elderberry #5B1B3A. Tipografías Fredoka (títulos) y Nunito (texto). Montañas, teleférico, nubes, postes de centinela. Tenemos un PPT en Canva con esta estética.
+
+QUIÉN SOY Y CÓMO TRABAJAMOS
+
+- Soy parte de un grupo universitario de 4 personas (Taller IV: Problema y concepto, FaAAD UDP, Diseño). Integrantes: Ariad Guerra, Javiera Zapata, Amanda Venegas, Aileen Vargas. Docentes: Carolina Pino y Felipe Roa. Ayudante: Santiago Gaete.
+- No sé programar: tú escribes el código y yo pruebo y decido. Estoy aprendiendo con GitHub Desktop y VS Code.
+- Mi forma de escribir es informal. Antes de hacer algo, dime en pocas líneas lo que entendiste.
+- Tengo créditos limitados: responde completo y eficiente, con pocas preguntas y muchos pasos por mensaje.
+- Todo tiene que ser gratis.
+- NO cambies la identidad visual (título "Tupahue", tipografía Fredoka, colores, portada) sin preguntarme. Una vez cambiaste la tipografía del título y no debió pasar.
+- Mi grupo también edita el index.html en GitHub: antes de modificar, revisa la última versión del repositorio y conserva sus cambios.
+
+QUÉ ES TUPAHUE
+
 - Plataforma web (idealmente app a futuro) de juego urbano colectivo. Grupos de hasta 6 personas recorren un lugar y resuelven misiones que nadie puede hacer solo.
 - Concepto: comunidad + juego urbano, entendiendo el juego en su sentido original (Huizinga), no como algo infantil.
 - Referentes: Huizinga (Homo ludens), Caillois, Debord (Teoría de la deriva), Lefebvre (El derecho a la ciudad), Montola/Stenros/Waern (Pervasive Games), McGonigal, Byung-Chul Han.
@@ -293,6 +312,7 @@ QUÉ ES TUPAHUE
 - Estética: paleta poppy #D6533F, terracotta #87332B, whitesand #E5C1A1, ashwagandha #5C4E16, grass #84752F, wine #863B56, elderberry #5B1B3A. Tipografías Fredoka (títulos) y Nunito (texto). Montañas, teleférico, nubes, postes de centinela. Tenemos un PPT en Canva con esta estética.
 
 CÓMO FUNCIONA EL JUEGO (versión v7)
+
 1. Un tótem con QR abre la página. El registro (nombre, correo, mayor de 18) se pide solo la primera vez y se guarda en el celular.
 2. Quien crea la sala es el Profeta (anfitrión) y comparte un código de 4 letras. Hay un modo con "jugadores simulados" para probar sola.
 3. Los 6 roles se reparten solos (con menos de 6 personas, alguien tiene 2): Profeta (lee la historia, las pistas y las instrucciones), Navegador (brújula), Fotógrafo/a (cámara + IA), Agitador (acelerómetro y toques), Sonidista (micrófono, antes se llamaba "Micrófono") y Equilibrista (giroscopio).
@@ -305,11 +325,12 @@ CÓMO FUNCIONA EL JUEGO (versión v7)
    4 Auditorio (3er piso): Colección de sonidos, con tareas simultáneas.
    5 LID: Simón dice por roles. El Profeta nombra roles en orden y cada uno hace su gesto. Secuencias de 3, 4 y 5 pasos.
    6 Sala del Taller de Interacción Digital: cierre.
-   Reglas: las grabaciones valen si suenan fuerte, sin aprobación del Profeta. Si la IA no reconoce una foto 2 veces, se regala. Todos ven la lista del equipo 
+   Reglas: las grabaciones valen si suenan fuerte, sin aprobación del Profeta. Si la IA no reconoce una foto 2 veces, se regala. Todos ven la lista del equipo con ✓, … y ▶️.
 7. Final: pieza audiovisual en grande (fotos y audios del recorrido, se reproduce en el celular del Profeta), insignias por rol con nivel Oro, Plata o Bronce (quedan guardadas en el celular) y estadísticas (tiempo, errores, ayudas, clima, roles). La postal dibujada a mano se entrega en físico.
 8. Si la página se recarga, vuelve sola a la sala.
 
 TÉCNICA
+
 - Un solo archivo index.html: HTML + JavaScript + Tailwind (CDN). Repositorio: https://github.com/riuzeint/TUPAHUE. Publicado en https://riuzeint.github.io/TUPAHUE/
 - Salas en tiempo real con MQTT, conectado a 2 servidores públicos a la vez (HiveMQ y EMQX). Modelo anfitrión: el Profeta guarda el estado (procesar) y lo envía a todos (publicar); cada celular dibuja su pantalla (render).
 - Sensores: deviceorientation, devicemotion, getUserMedia y MediaRecorder, Web NFC (Android), IA COCO-SSD (TensorFlow.js), detección de color propia y clima con Open-Meteo.
@@ -319,7 +340,13 @@ TÉCNICA
 - Limitaciones: en iPhone no hay vibración ni lectura de NFC dentro de la página. El broker MQTT público es solo para pruebas.
 
 HISTORIAL RESUMIDO
-v1: exploración urbana creepy en el cerro (descartada). v2: GPS, sonido y 5 checkpoints. v3: salas y misiones colectivas (nombre provisorio "Arreboles"). v4: 6 roles, NFC y el diseño del grupo. v5: textos más grandes, NFC en Android y arreglo de salas. v6: tareas por rol, comodín NFC, reconexión automática e insignias. v7: Retrato colectivo, Simón dice, Sonidista y centinelas. Hubo un testeo en terreno con profesores. Los problemas que salieron: roles sin nada que hacer, Profeta sobrecargado, IA poco confiable y NFC trabado. Todos se corrigieron en la v6 y la v7
+
+v1: exploración urbana creepy en el cerro (descartada).
+v2: GPS, sonido y 5 checkpoints.
+v3: salas y misiones colectivas (nombre provisorio "Arreboles").
+v4: 6 roles, NFC y el diseño del grupo.
+v5: textos más grandes, NFC en Android y arreglo de salas. v6: tareas por rol, comodín NFC, reconexión automática e insignias.
+v7: Retrato colectivo, Simón dice, Sonidista y centinelas. Hubo un testeo en terreno con profesores. Los problemas que salieron: roles sin nada que hacer, Profeta sobrecargado, IA poco confiable y NFC trabado. Todos se corrigieron en la v6 y la v7
 ```
 
 ### Código entregado por IA
